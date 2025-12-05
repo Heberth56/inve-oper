@@ -1,0 +1,148 @@
+/* Fondo general tipo Tailwind (degradado pastel) */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #fdf2f8, #dbeafe);
+    /* pink-100 → blue-100 */
+    margin: 0;
+    padding: 24px;
+    color: #1e293b;
+    /* slate-800 */
+}
+
+/* Títulos */
+h1,
+h2 {
+    text-align: center;
+    color: #0f172a;
+    /* slate-900 */
+    font-weight: 700;
+}
+
+/* Card principal estilo Tailwind */
+.container {
+    max-width: 800px;
+    margin: auto;
+    background: #ffffff;
+    padding: 28px;
+    border-radius: 16px;
+    /* rounded-2xl */
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+    /* shadow-xl */
+    border: 1px solid #e2e8f0;
+    /* slate-300 */
+}
+
+/* Etiquetas y elementos */
+label,
+input,
+button {
+    display: block;
+    margin: 14px 0;
+    font-size: 16px;
+    color: #334155;
+    /* slate-700 */
+}
+
+/* Inputs estilo Tailwind */
+input {
+    padding: 10px;
+    width: 100%;
+    border: 1px solid #cbd5e1;
+    /* slate-300 */
+    border-radius: 10px;
+    /* rounded-xl */
+    background: #f8fafc;
+    /* slate-50 */
+    transition: all 0.25s;
+}
+
+input:focus {
+    outline: none;
+    border-color: #38bdf8;
+    /* sky-400 */
+    box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.35);
+    /* ring-sky-400/35 */
+}
+
+/* Botón estilo Tailwind */
+button {
+    background: #6366f1;
+    /* indigo-500 */
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 10px;
+    /* rounded-xl */
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.25s;
+}
+
+button:hover {
+    background: #4f46e5;
+    /* indigo-600 */
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(99, 102, 241, 0.35);
+}
+
+/* Tablas estilo Tailwind */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: #ffffff;
+    border-radius: 12px;
+    /* rounded-xl */
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
+}
+
+th,
+td {
+    border: 1px solid #e2e8f0;
+    /* slate-300 */
+    padding: 12px;
+    text-align: center;
+    font-size: 15px;
+}
+
+th {
+    background: #6366f1;
+    /* indigo-500 */
+    color: white;
+    font-weight: 600;
+}
+
+/* Resultados con estilo Tailwind */
+.resultados {
+    margin-top: 32px;
+    padding: 22px;
+    background: #f1f5f9;
+    /* slate-100 */
+    border: 2px solid #6366f1;
+    /* indigo-500 */
+    border-radius: 16px;
+    /* rounded-2xl */
+    text-align: center;
+    font-size: 20px;
+    font-weight: 700;
+    color: #1e293b;
+    /* slate-800 */
+    box-shadow: 0 8px 16px rgba(99, 102, 241, 0.25);
+    transition: 0.3s;
+}
+
+.resultados:hover {
+    transform: scale(1.05);
+    background: #e0e7ff;
+    /* indigo-100 */
+}
+
+.resultados span {
+    display: block;
+    margin: 10px 0;
+    color: #4f46e5;
+    /* indigo-600 */
+    font-size: 22px;
+    font-weight: 600;
+}

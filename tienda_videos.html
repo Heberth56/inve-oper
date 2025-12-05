@@ -1,0 +1,48 @@
+<!-- NOMBRE: HEBERT MAMANI PERCA RU:200075760    CI:11547948 -->
+<!-- PARALELO: 6TO "C" -->
+<!-- ASIGNATURA: INVESTIGACION OPERATIVA -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tienda de videos</title>
+    <link rel="stylesheet" href="./css/tienda.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>SIMULACIÓN</h1>
+      <h2>🎬 Tienda de Videos</h2>
+
+      <!-- Formulario para agregar películas -->
+      <label for="nuevaPelicula">Agregar nueva película:</label>
+      <input type="text" id="nuevaPelicula" placeholder="Ejemplo: Titanic" />
+      <button onclick="agregarPelicula()">Agregar</button>
+
+      <!-- Formulario para alquilar una película -->
+      <label for="alquilar">Alquilar película:</label>
+      <input
+        type="text"
+        id="alquilar"
+        placeholder="Ingrese nombre de la película"
+      />
+      <button onclick="alquilarPelicula()">Alquilar</button>
+
+      <!-- Formulario para devolver una película -->
+      <label for="devolver">Devolver película:</label>
+      <input
+        type="text"
+        id="devolver"
+        placeholder="Ingrese nombre de la película"
+      />
+      <button onclick="devolverPelicula()">Devolver</button>
+
+      <!-- Aquí se mostrará la tabla del catálogo -->
+      <div id="tabla"></div>
+
+      <!-- Aquí aparecerán los mensajes e informes -->
+      <div class="resultados" id="resultados"></div>
+    </div>
+    <script src="./js/tienda.js"></script>
+  </body>
+</html>

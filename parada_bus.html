@@ -1,0 +1,33 @@
+<!-- NOMBRE: HEBERT MAMANI PERCA RU: 200075760   CI:11547948 -->
+<!-- PARALELO: 6TO "C" -->
+<!-- ASIGNATURA: INVESTIGACION OPERATIVA -->
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Parada de bus</title>
+    <link rel="stylesheet" href="./css/parada_bus.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Contenedor principal -->
+      <h1>SIMULACIÓN</h1>
+      <!-- Título principal -->
+      <h2>🚌 Parada de Bus</h2>
+      <!-- Título Secundario -->
+      <label for="clientes">Ingrese número de clientes a simular:</label>
+      <!-- Etiqueta para el input -->
+      <input type="number" id="clientes" min="1" placeholder="Ejemplo: 10" />
+      <!-- Campo para ingresar número de clientes -->
+      <button onclick="simularParada()">Simular</button>
+      <!-- Botón que ejecuta la función -->
+
+      <div id="tabla"></div>
+      <!-- Aquí se insertará la tabla generada -->
+      <div class="resultados" id="resultados"></div>
+      <!-- Aquí se mostrarán los resultados -->
+    </div>
+    <script src="./js/parada_bus.js"></script>
+  </body>
+</html>

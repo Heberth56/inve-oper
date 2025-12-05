@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Página principal</title>
+    <link rel="stylesheet" href="./css/index.css" />
+  </head>
+  <body>
+    <nav>
+      <a class="active" onclick="loadPage('home.html', this)">Home</a>
+      <a onclick="loadPage('loteria.html', this)">Lotería</a>
+      <a onclick="loadPage('parada_bus.html', this)">Parada Bus</a>
+      <a onclick="loadPage('tienda_videos.html', this)">Tienda de Videos</a>
+    </nav>
+    <iframe id="view" src="home.html"></iframe>
+    <script src="./js/index.js"></script>
+  </body>
+</html>
